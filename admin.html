@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Admin set-up - ABA Tracker Tutorial</title>
+<link rel="stylesheet" href="style.css?v=13">
+</head>
+<body>
+<div class="layout">
+  <aside class="side">
+    <div class="brand"><div class="logo">A</div><div>ABA Tracker<small>Tutorial</small></div></div>
+    <h4>Topics</h4>
+    <a href="index.html">Home</a>
+    <a href="workflow.html">How it all fits</a>
+    <a href="signin.html">Signing in</a>
+    <a href="roles.html">Roles &amp; permissions</a>
+    <a href="upload.html">Uploading work</a>
+    <a href="dashboard.html">Dashboard &amp; history</a>
+    <a href="audit.html">Audit</a>
+    <a href="disputes.html">Disputes</a>
+    <a href="team.html">Team &amp; reports</a>
+    <a class="on" href="admin.html">Admin set-up</a>
+    <a class="sub" href="#menu">1. The Admin menu</a>
+    <a class="sub" href="#users">2. Users &amp; teams</a>
+    <a class="sub" href="#roles">3. Roles &amp; permissions</a>
+    <a class="sub" href="#functions">4. Practices &amp; targets</a>
+    <a class="sub" href="#lists">5. Dropdown lists</a>
+    <a class="sub" href="#rules">6. Targets &amp; rules</a>
+    <a class="sub" href="#calendar">7. Holidays &amp; leave</a>
+    <a class="sub" href="#emails">8. Emails</a>
+  </aside>
+  <main>
+    <div class="crumb"><a href="index.html">Tutorial</a> / Admin set-up</div>
+    <h1>Admin set-up</h1>
+    <p class="lead">The Admin part of the menu is where the app is set up: who can sign in, what each role can do, the practices and their targets, the rules behind the percentages, holidays and leave, and emails.</p>
+    <p class="note"><span class="pill role" style="--c:#111827">Manager</span> all of it &nbsp;&middot;&nbsp; <span class="pill role" style="--c:#7c3aed">Quality Manager</span> Dropdown lists &nbsp;&middot;&nbsp; <span class="pill role" style="--c:#0d9488">TL</span> own team's leave</p>
+
+    <h2 id="menu"><span class="n">1</span>The Admin menu</h2>
+    <div class="tablewrap"><table><thead><tr><th>Menu</th><th>What it is for</th><th>Who</th></tr></thead><tbody>
+<tr><td><b>Users &amp; teams</b></td><td>Who can sign in, their role and team, passwords, PeopleHub.</td><td><span class="pill role" style="--c:#111827">Manager</span></td></tr>
+<tr><td><b>Roles &amp; permissions</b></td><td>What each role can do.</td><td><span class="pill role" style="--c:#111827">Manager</span></td></tr>
+<tr><td><b>Practices &amp; targets</b></td><td>Practices, functions, daily targets and how each function is audited.</td><td><span class="pill role" style="--c:#111827">Manager</span></td></tr>
+<tr><td><b>Dropdown lists</b></td><td>The choices in the work template and the audit file.</td><td><span class="pill role" style="--c:#7c3aed">Quality Manager</span> <span class="pill role" style="--c:#111827">Manager</span></td></tr>
+<tr><td><b>Targets &amp; rules</b></td><td>How Production % and Quality % are calculated, and the time windows.</td><td><span class="pill role" style="--c:#111827">Manager</span></td></tr>
+<tr><td><b>Holidays &amp; leave</b></td><td>Holidays and members' leave days.</td><td><span class="pill role" style="--c:#0d9488">TL</span> <span class="pill role" style="--c:#111827">Manager</span></td></tr>
+<tr><td><b>Emails</b></td><td>Switch emails on or off, test them, change their wording.</td><td><span class="pill role" style="--c:#111827">Manager</span></td></tr>
+</tbody></table></div>
+
+    <h2 id="users"><span class="n">2</span>Users &amp; teams</h2>
+    <p class="note">People come from <b>PeopleHub</b>, the company's employee master. The app reads it every few minutes; it never writes back to it.</p>
+    <div class="sample">
+      <div class="sample-tag">Sample &middot; the Users list</div>
+    <div class="tablewrap"><table><thead><tr><th>Name</th><th>Employee ID</th><th>Username</th><th>Role</th><th>Team</th><th>Works on ABA</th><th>Status</th><th></th></tr></thead><tbody>
+<tr><td>Sample Member<span class="help">Executive - Billing &middot; Operations</span></td><td>ASP0000</td><td>asp0000</td><td>Member</td><td>Sample Team</td><td>&#9745; Yes</td><td><span class="pill yes">Active</span></td><td><span class="btnm">Edit</span> <span class="btnm">Reset password</span></td></tr>
+<tr><td>Sample Lead<span class="help">Team Leader &middot; Operations</span></td><td>ASP0010</td><td>asp0010</td><td>TL <span class="pill part">Locked</span></td><td>Sample Team</td><td>&#9745; Yes</td><td><span class="pill yes">Active</span> <span class="pill part">Default password</span></td><td><span class="btnm">Edit</span> <span class="btnm">Reset password</span></td></tr>
+<tr><td>Sample Auditor<span class="help">Quality Analyst &middot; Quality</span></td><td>ASP0020</td><td>asp0020</td><td>QA</td><td>&ndash;</td><td>&#9744; No</td><td><span class="pill part">Not on ABA</span></td><td><span class="btnm">Edit</span></td></tr>
+</tbody></table></div>
+
+    </div>
+    <div class="tablewrap"><table><tbody>
+<tr><td style="width:240px"><b>Works on ABA</b></td><td>The switch that lets a person sign in. People in an ABA team are switched on automatically. Others, such as the Quality department, are switched on here one by one.</td></tr>
+<tr><td style="width:240px"><b>Role</b></td><td>Decided from the person's designation and reporting line. If you change it by hand it is <span class="pill part">Locked</span> and PeopleHub no longer changes it. <b>Remove role lock</b> hands it back.</td></tr>
+<tr><td style="width:240px"><b>Team</b></td><td>Follows the person they report to in PeopleHub.</td></tr>
+<tr><td style="width:240px"><b>Start date</b></td><td>Ramp-up is counted from this date.</td></tr>
+<tr><td style="width:240px"><b>Show</b></td><td>Filter the list: <i>Can sign in</i>, <i>Quality department</i>, <i>Cannot sign in</i>, <i>Everyone</i>. Search works on name, ID, designation and department.</td></tr>
+<tr><td style="width:240px"><b>Status</b></td><td><span class="pill yes">Active</span> <span class="pill part">Not on ABA</span> <span class="pill bad">Locked</span> <span class="pill wait">Out of scope</span> <span class="pill part">Left the company</span>, plus <span class="pill wait">No password yet</span> and <span class="pill part">Default password</span>.</td></tr>
+</tbody></table></div>
+    <p class="note" style="margin-top:18px"><b>Passwords</b></p>
+    <div class="grid c2">
+      <div class="card"><b>Reset password</b><p style="margin:6px 0 0">Click <b>Reset password</b> on the person. Either <b>Reset to the default password</b>, or type another one (at least 10 characters) and give it to them in person. This also unlocks a locked account.</p></div>
+      <div class="card"><b>Teams</b><p style="margin:6px 0 0">The Teams box lists the teams. You can add, rename, deactivate and activate a team.</p></div>
+    </div>
+    <p class="note" style="margin-top:18px"><b>PeopleHub box</b></p>
+    <div class="tablewrap"><table><tbody>
+<tr><td style="width:240px"><b>Sync now</b></td><td>Reads PeopleHub straight away, without waiting for the next automatic read.</td></tr>
+<tr><td style="width:240px"><b>Last successful sync</b></td><td>When it last worked, and how many people are in scope.</td></tr>
+<tr><td style="width:240px"><b>Needs a look</b></td><td>Things the sync could not decide by itself, for example <i>No role rule matches</i>, <i>No active manager</i>, <i>Moved out of scope</i> or <i>Email already used</i>. Fix the cause, then click <b>Mark as looked at</b>. If the cause is still there, the entry comes back.</td></tr>
+</tbody></table></div>
+    <div class="callout"><b>How a role is decided</b>A person's role follows their designation, as listed on the <a href="roles.html">Roles &amp; permissions</a> page. A new designation that fits no rule appears under <i>Needs a look</i>.</div>
+
+    <h2 id="roles"><span class="n">3</span>Roles &amp; permissions</h2>
+    <p class="note">A grid of permissions against roles. Tick what each role can do and save. Changes apply as soon as you save.</p>
+    <div class="tablewrap"><table><tbody>
+<tr><td style="width:240px"><b>Tick or untick</b></td><td>Gives or removes one permission for one role.</td></tr>
+<tr><td style="width:240px"><b>Add role</b></td><td>Type a name under <i>Add a role</i>. A new role starts with no permissions.</td></tr>
+<tr><td style="width:240px"><b>Rename</b></td><td>Changes the role's name everywhere.</td></tr>
+<tr><td style="width:240px"><b>Delete</b></td><td>Offered only for a role that no user has.</td></tr>
+</tbody></table></div>
+    <div class="callout"><b>What each permission means</b>The full list is on the <a href="roles.html">Roles &amp; permissions</a> page.</div>
+
+    <h2 id="functions"><span class="n">4</span>Practices &amp; targets</h2>
+    <p class="note">The master list. Each function belongs to a practice and a process, and carries its own daily target.</p>
+    <div class="sample">
+      <div class="sample-tag">Sample &middot; Practices &amp; targets</div>
+    <div class="tablewrap"><table><thead><tr><th>Practice</th><th>Process</th><th>Function</th><th>Work type</th><th class="r">Daily target</th><th>Audit</th><th></th></tr></thead><tbody>
+<tr><td>Practice A</td><td>Billing</td><td>Charge Entry</td><td>Item-level</td><td class="r">160</td><td>Item by item</td><td><span class="btnm">Edit</span></td></tr>
+<tr><td>Practice A</td><td>Billing</td><td>BHPN Billing</td><td>Bulk</td><td class="r">600</td><td>Bulk</td><td><span class="btnm">Edit</span></td></tr>
+<tr><td>Practice A</td><td>Billing</td><td>Downtime</td><td>Bulk &middot; downtime</td><td class="r">&ndash;</td><td>Not audited</td><td><span class="btnm">Edit</span></td></tr>
+<tr><td>Practice B</td><td>AR</td><td>AR Follow-up</td><td>Item-level</td><td class="r">80</td><td>Item by item</td><td><span class="btnm">Edit</span></td></tr>
+</tbody></table></div>
+
+    </div>
+    <div class="tablewrap"><table><tbody>
+<tr><td style="width:240px"><b>Daily target per member</b></td><td>The work one member is expected to do in a full day. Leave empty for no target.</td></tr>
+<tr><td style="width:240px"><b>Target effective from</b></td><td>The date the new target starts. Earlier days keep the target they had.</td></tr>
+<tr><td style="width:240px"><b>Work type</b></td><td>Item-level (one row per claim) or bulk (one total per day). <i>Count by</i> applies to bulk work.</td></tr>
+<tr><td style="width:240px"><b>Downtime</b></td><td>A downtime function has no target; its hours reduce the day's target.</td></tr>
+<tr><td style="width:240px"><b>Audit</b></td><td>Item by item, bulk, or not audited. Item by item needs item-level work with a reference ID.</td></tr>
+<tr><td style="width:240px"><b>Quality % target for this function</b></td><td>Leave empty to use the general Quality % target.</td></tr>
+<tr><td style="width:240px"><b>QA target per day</b></td><td>Used only when QA productivity is tracked.</td></tr>
+<tr><td style="width:240px"><b>Practices</b></td><td><b>Add a practice</b>, <b>Rename</b>, <b>Deactivate</b> / <b>Activate</b>.</td></tr>
+</tbody></table></div>
+    <div class="callout"><b>After a change</b>Ask members to download the template again, so its lists show the new practices and functions.</div>
+
+    <h2 id="lists"><span class="n">5</span>Dropdown lists</h2>
+    <div class="tablewrap"><table><thead><tr><th>List</th><th>Used in</th></tr></thead><tbody>
+<tr><td>Action / Status</td><td>The work template: what members can select for item-level work.</td></tr>
+<tr><td>Reference ID Type</td><td>The work template: for example Claim ID or Encounter ID.</td></tr>
+<tr><td>Area of Error</td><td>The audit file.</td></tr>
+<tr><td>Error Category</td><td>The audit file.</td></tr>
+<tr><td>Error Classification</td><td>The audit file.</td></tr>
+</tbody></table></div>
+    <div class="tablewrap"><table><tbody>
+<tr><td style="width:240px"><b>Add</b></td><td>Type the new value and click <b>Add</b>.</td></tr>
+<tr><td style="width:240px"><b>Rename</b></td><td>Changes the wording of a value.</td></tr>
+<tr><td style="width:240px"><b>Remove / Restore</b></td><td>A removed value is no longer offered but stays on old records. It can be restored.</td></tr>
+</tbody></table></div>
+
+    <h2 id="rules"><span class="n">6</span>Targets &amp; rules</h2>
+    <p class="note">Each rule shows its present value and its default. Change the value, pick the <b>Effective from</b> date, and click <b>Save</b>.</p>
+    <div class="sample">
+      <div class="sample-tag">Sample &middot; changing a rule</div>
+    <div class="tablewrap"><table><tbody>
+<tr><td><b>Quality % target</b><span class="help">The Quality % a member is expected to reach.</span><span class="pill part">Changes to 97 on 1 Jan 2027</span></td><td><div class="inp" style="width:110px">98</div><span class="help">Default: 98</span></td><td></td><td></td></tr>
+<tr><td><b>Audit sample size (%)</b><span class="help">Share of each member's daily item-level work selected for audit.</span></td><td><div class="inp" style="width:110px">12</div><span class="help">Default: 10</span></td><td><b style="font-size:12.5px">Effective from</b><div class="inp" style="width:130px">2026-12-17</div></td><td><span class="btnm primary">Save</span></td></tr>
+</tbody></table></div>
+
+    </div>
+    <div class="callout"><b>Changes never rewrite the past</b>A change applies from its effective-from date. Results already calculated for earlier days stay as they were. Every change is recorded in the <i>Settings change log</i> report.</div>
+    <p class="note" style="margin-top:18px"><b>The rules and their defaults</b></p>
+    <div class="tablewrap"><table><thead><tr><th>Group</th><th>Rule</th><th>Default</th></tr></thead><tbody>
+<tr><td>Quality</td><td>Quality % target</td><td>98</td></tr>
+<tr><td>Quality</td><td>Quality % method</td><td>Weighted: Fatal and Non-Fatal errors count by their weight</td></tr>
+<tr><td>Quality</td><td>Error weight: Fatal / Non-Fatal</td><td>1 / 0.5</td></tr>
+<tr><td>Audit</td><td>Audit sample size (%)</td><td>10</td></tr>
+<tr><td>Audit</td><td>Audit sample: minimum items</td><td>1</td></tr>
+<tr><td>Audit</td><td>Track QA productivity</td><td>Off</td></tr>
+<tr><td>Production</td><td>Multi-function target method</td><td>Average of the functions' Production %</td></tr>
+<tr><td>Production</td><td>Ramp-up length / target</td><td>4 weeks at 50% of the full target</td></tr>
+<tr><td>Production</td><td>Shift length (hours)</td><td>8</td></tr>
+<tr><td>Production</td><td>Missing upload counts as 0%</td><td>Off</td></tr>
+<tr><td>Calendar</td><td>Skip leave and holidays</td><td>On</td></tr>
+<tr><td>Calendar</td><td>Weekly off days</td><td>Saturday and Sunday</td></tr>
+<tr><td>Upload</td><td>Upload window / Correction window (hours)</td><td>24 / 48</td></tr>
+<tr><td>Disputes</td><td>Dispute window (hours)</td><td>48</td></tr>
+<tr><td>Disputes</td><td>Disputes per error</td><td>1</td></tr>
+<tr><td>Disputes</td><td>Reviewer cannot be the auditor</td><td>On</td></tr>
+<tr><td>Data</td><td>Keep work records for (months)</td><td>0, which keeps everything</td></tr>
+<tr><td>Login</td><td>Sign in with username and password</td><td>On</td></tr>
+<tr><td>Login</td><td>Sign in with Microsoft</td><td>Off until the server is set up for it</td></tr>
+<tr><td>Login</td><td>Force a new password at first sign-in</td><td>Off</td></tr>
+</tbody></table></div>
+    <div class="callout warn"><b>Defaults, not necessarily today's values</b>The table shows what the app starts with. The Targets &amp; rules screen shows the values in use now.</div>
+
+    <h2 id="calendar"><span class="n">7</span>Holidays &amp; leave</h2>
+    <p class="note">Holidays and leave days carry no target and are not counted as missing uploads.</p>
+    <div class="grid c2">
+      <div class="card"><b>Holidays</b><p style="margin:6px 0 0">Pick the year, then add a holiday with its date and name, or remove one. The list applies to everyone.</p></div>
+      <div class="card"><b>Leave</b><p style="margin:6px 0 0">Under <i>Record leave</i> choose the member, the <b>From</b> date, an optional <b>To</b> date and an optional note, then <b>Save leave</b>. Remove a day from the <i>Leave</i> list if it was entered by mistake.</p></div>
+    </div>
+    <div class="callout"><b>Who does what</b><span class="pill role" style="--c:#111827">Manager</span> manages the holiday list and anyone's leave. <span class="pill role" style="--c:#0d9488">TL</span> records leave for their own team.</div>
+
+    <h2 id="emails"><span class="n">8</span>Emails</h2>
+    <div class="sample">
+      <div class="sample-tag">Sample &middot; the Emails screen</div>
+      <div class="card"><b>Sending</b>
+        <p style="margin:8px 0">&#9745; <b>Send emails</b> <span style="color:var(--muted)">(when off, the app sends no email at all)</span></p>
+        <div class="grid c3"><div><p class="cap" style="margin:0 0 4px">Mode</p><div class="inp">Test &#9662;</div></div><div><p class="cap" style="margin:0 0 4px">Test email address</p><div class="inp">name@company.com</div></div><div style="align-self:end"><span class="btnm">Save address</span></div></div>
+        <p style="color:var(--muted);font-size:12.5px;margin:10px 0 0">Status: <span class="pill part">On, test mode</span> &middot; Sent through: Microsoft 365 &middot; 0 waiting to be sent</p></div>
+    </div>
+    <div class="tablewrap"><table><tbody>
+<tr><td style="width:240px"><b>Send emails</b></td><td>The main switch. When off, the app sends no email at all.</td></tr>
+<tr><td style="width:240px"><b>Mode: Test</b></td><td>Every email goes only to the test address. Use this to check the wording safely.</td></tr>
+<tr><td style="width:240px"><b>Mode: Live</b></td><td>Emails go to the real people. The app asks you to confirm before switching.</td></tr>
+<tr><td style="width:240px"><b>Edit / test</b></td><td>On each email: change the subject and text, send yourself a sample, switch that email on or off, or go back to the <b>Standard wording</b>.</td></tr>
+<tr><td style="width:240px"><b>Last 30 emails</b></td><td>Who each email was meant for, where it went, and whether it was sent.</td></tr>
+</tbody></table></div>
+    <p class="note" style="margin-top:18px"><b>The emails the app sends</b></p>
+    <div class="tablewrap"><table><thead><tr><th>Email</th><th>When it is sent</th></tr></thead><tbody>
+<tr><td>Account ready</td><td>To a person when they are added to the app and can sign in.</td></tr>
+<tr><td>Password was reset</td><td>To a person when a Manager resets their password.</td></tr>
+<tr><td>Work not uploaded</td><td>Each morning to a member who did not upload for the last working day. Their TL gets a copy.</td></tr>
+<tr><td>Audit error recorded</td><td>To a member when an audit records one or more errors on their work.</td></tr>
+<tr><td>Dispute raised</td><td>To the people who review disputes when a member raises one.</td></tr>
+<tr><td>Dispute accepted or rejected</td><td>To the member when their dispute is decided.</td></tr>
+<tr><td>PeopleHub review list</td><td>To Managers when the PeopleHub sync finds something it cannot decide by itself.</td></tr>
+</tbody></table></div>
+
+    <footer>ABA Production &amp; Quality Tracker &middot; Tutorial &middot; The app holds no patient details.</footer>
+  </main>
+</div>
+</body>
+</html>

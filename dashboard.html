@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dashboard &amp; history - ABA Tracker Tutorial</title>
+<link rel="stylesheet" href="style.css?v=13">
+</head>
+<body>
+<div class="layout">
+  <aside class="side">
+    <div class="brand"><div class="logo">A</div><div>ABA Tracker<small>Tutorial</small></div></div>
+    <h4>Topics</h4>
+    <a href="index.html">Home</a>
+    <a href="workflow.html">How it all fits</a>
+    <a href="signin.html">Signing in</a>
+    <a href="roles.html">Roles &amp; permissions</a>
+    <a href="upload.html">Uploading work</a>
+    <a class="on" href="dashboard.html">Dashboard &amp; history</a>
+    <a class="sub" href="#glance">1. My dashboard at a glance</a>
+    <a class="sub" href="#notices">2. Messages at the top</a>
+    <a class="sub" href="#colours">3. What the colours mean</a>
+    <a class="sub" href="#production">4. How Production % works</a>
+    <a class="sub" href="#quality">5. How Quality % works</a>
+    <a class="sub" href="#history">6. My work history</a>
+    <a class="sub" href="#roles">7. What each role sees</a>
+    <a href="audit.html">Audit</a>
+    <a href="disputes.html">Disputes</a>
+    <a href="team.html">Team &amp; reports</a>
+    <a href="admin.html">Admin set-up</a>
+  </aside>
+  <main>
+    <div class="crumb"><a href="index.html">Tutorial</a> / Dashboard &amp; history</div>
+    <h1>Dashboard &amp; history</h1>
+    <p class="lead">The dashboard shows how your month is going in two numbers, Production % and Quality %. Work history shows every day you uploaded, row by row, with its audit results.</p>
+    <p class="note"><span class="pill role" style="--c:#2563eb">Member</span> <span class="pill role" style="--c:#0d9488">TL</span> &nbsp;Menu: <b>My dashboard</b> and <b>My work history</b></p>
+
+    <h2 id="glance"><span class="n">1</span>My dashboard at a glance</h2>
+    <p class="note">This is how the dashboard looks for one month. Use the month picker at the top right to see an earlier month.</p>
+    <div class="sample">
+      <div class="sample-tag">Sample &middot; example figures only</div>
+      <div class="grid c4">
+        <div class="card tile"><div class="lbl">Production %</div><div class="val a">96.4%</div><div class="hint">&#9650; 2.1 points vs last month</div></div>
+        <div class="card tile"><div class="lbl">Quality %</div><div class="val g">98.7%</div><div class="hint">Target 98% &middot; &#9660; 0.4 points vs last month</div></div>
+        <div class="card tile"><div class="lbl">Work done</div><div class="val">1,842</div><div class="hint">12 days uploaded</div></div>
+        <div class="card tile"><div class="lbl">Audited</div><div class="val">186</div><div class="hint">1 Fatal &middot; 3 Non-Fatal errors</div></div>
+      </div>
+      <div class="card" style="margin-top:14px"><b>Production % by day</b>
+        <div class="bars"><div class="bar"><span class="v">92%</span><i class="a" style="height:101px"></i><span class="l">1</span></div><div class="bar"><span class="v">104%</span><i class="g" style="height:114px"></i><span class="l">2</span></div><div class="bar"><span class="v">98%</span><i class="a" style="height:108px"></i><span class="l">3</span></div><div class="bar"><span class="v">88%</span><i class="r" style="height:97px"></i><span class="l">4</span></div><div class="bar"><span class="v">101%</span><i class="g" style="height:111px"></i><span class="l">5</span></div><div class="bar"><span class="v">96%</span><i class="a" style="height:106px"></i><span class="l">8</span></div><div class="bar"><span class="v">110%</span><i class="g" style="height:121px"></i><span class="l">9</span></div><div class="bar"><span class="v">94%</span><i class="a" style="height:103px"></i><span class="l">10</span></div><div class="bar"><span class="v">99%</span><i class="a" style="height:109px"></i><span class="l">11</span></div><div class="bar"><span class="v">83%</span><i class="r" style="height:91px"></i><span class="l">14</span></div><div class="bar"><span class="v">97%</span><i class="a" style="height:107px"></i><span class="l">15</span></div><div class="bar"><span class="v">95%</span><i class="a" style="height:105px"></i><span class="l">16</span></div></div></div>
+      <div class="grid c2" style="margin-top:14px">
+        <div class="tablewrap"><table><thead><tr><th>By function</th><th class="r">Days</th><th class="r">Work done</th><th class="r">Average %</th></tr></thead><tbody>
+          <tr><td>Practice A &middot; Charge Entry</td><td class="r">9</td><td class="r">1,120</td><td class="r a">97.2%</td></tr>
+          <tr><td>Practice A &middot; Payment Posting</td><td class="r">5</td><td class="r">402</td><td class="r g">101.5%</td></tr>
+          <tr><td>Practice B &middot; AR Follow-up</td><td class="r">4</td><td class="r">320</td><td class="r re">88.9%</td></tr>
+        </tbody></table></div>
+        <div class="tablewrap"><table><thead><tr><th>Recent days</th><th class="r">Done</th><th class="r">Production %</th><th class="r">Quality %</th></tr></thead><tbody>
+          <tr><td>Wed, 16 Dec</td><td class="r">148</td><td class="r a">95.0%</td><td class="r"><span style="color:var(--muted)">Audit pending</span></td></tr>
+          <tr><td>Tue, 15 Dec</td><td class="r">152</td><td class="r a">97.0%</td><td class="r g">100.0%</td></tr>
+          <tr><td>Mon, 14 Dec <span class="pill wait">Late</span></td><td class="r">129</td><td class="r re">83.0%</td><td class="r a">96.9%</td></tr>
+          <tr><td>Fri, 11 Dec</td><td class="r">155</td><td class="r a">99.0%</td><td class="r g">100.0%</td></tr>
+        </tbody></table></div>
+      </div>
+    </div>
+
+    <p class="note" style="margin-top:18px"><b>What each part tells you</b></p>
+    <div class="tablewrap"><table><tbody>
+      <tr><td style="width:240px"><b>Production %</b></td><td>The average of your daily Production %, with the change against last month.</td></tr>
+      <tr><td><b>Quality %</b></td><td>Your Quality % for the month, the target, and the change against last month.</td></tr>
+      <tr><td><b>Work done</b></td><td>Total work done, and the number of days uploaded.</td></tr>
+      <tr><td><b>Audited</b></td><td>Items audited, with the Fatal and Non-Fatal errors found.</td></tr>
+      <tr><td><b>Production % by day</b></td><td>One bar for each day of the month.</td></tr>
+      <tr><td><b>By function</b></td><td>For each practice and function: the days worked, the work done and the average %.</td></tr>
+      <tr><td><b>Recent days</b></td><td>The last seven days with Done, Production % and Quality %. <i>Open work history</i> takes you to the full list.</td></tr>
+    </tbody></table></div>
+
+    <h2 id="notices"><span class="n">2</span>Messages you may see at the top</h2>
+    <div class="tablewrap"><table><thead><tr><th>Message</th><th>Meaning</th></tr></thead><tbody>
+      <tr><td>You have not uploaded today's work yet</td><td>A reminder, with an <b>Upload work</b> button.</td></tr>
+      <tr><td>You are in ramp-up</td><td>You are new, so your daily targets are reduced for now.</td></tr>
+      <tr><td>Your disputes are waiting for review</td><td>With a <b>View disputes</b> button.</td></tr>
+      <tr><td>Working days have no upload this month</td><td>Days where work was expected but nothing was uploaded.</td></tr>
+    </tbody></table></div>
+
+    <h2 id="colours"><span class="n">3</span>What the colours mean</h2>
+    <p class="note">Every percentage in the app is coloured the same way.</p>
+    <div class="tablewrap"><table><thead><tr><th style="width:140px">Colour</th><th>Production %</th><th>Quality %</th></tr></thead><tbody>
+      <tr><td><span class="dot" style="background:#047857"></span>Green</td><td>100% or more</td><td>At or above the quality target</td></tr>
+      <tr><td><span class="dot" style="background:#b45309"></span>Amber</td><td>90% to under 100%</td><td>Within 10% below the target</td></tr>
+      <tr><td><span class="dot" style="background:#b91c1c"></span>Red</td><td>Under 90%</td><td>Further below the target</td></tr>
+    </tbody></table></div>
+
+    <h2 id="production"><span class="n">4</span>How Production % is worked out</h2>
+    <div class="card formula">Production % = work done &divide; the day's target</div>
+    <div class="tablewrap" style="margin-top:14px"><table><tbody>
+      <tr><td style="width:240px"><b>For one function</b></td><td>Work done &divide; the day's target for that function.</td></tr>
+      <tr><td><b>A day with several functions</b></td><td>The % of each function, averaged.</td></tr>
+      <tr><td><b>For the month</b></td><td>The average of your daily Production %.</td></tr>
+    </tbody></table></div>
+    <p class="note" style="margin-top:18px"><b>What changes the target</b></p>
+    <div class="grid c3">
+      <div class="card"><b>Ramp-up</b><p style="margin:6px 0 0">A new member has a reduced target for the first weeks.</p></div>
+      <div class="card"><b>Downtime</b><p style="margin:6px 0 0">Hours logged as downtime reduce that day's target.</p></div>
+      <div class="card"><b>Leave, holidays and weekly off</b><p style="margin:6px 0 0">These days carry no target and are not counted as missing.</p></div>
+    </div>
+
+    <h2 id="quality"><span class="n">5</span>How Quality % is worked out</h2>
+    <div class="card formula">Quality % = (items audited &minus; errors) &divide; items audited</div>
+    <div class="tablewrap" style="margin-top:14px"><table><tbody>
+      <tr><td style="width:240px"><b>Fatal and Non-Fatal</b></td><td>A Fatal error counts in full. A Non-Fatal error counts as half.</td></tr>
+      <tr><td><b>Only audited work counts</b></td><td>A day shows <i>Audit pending</i> until the auditor records the result.</td></tr>
+      <tr><td><b>Accepted disputes</b></td><td>When a dispute is accepted, the error is removed and Quality % goes up again.</td></tr>
+    </tbody></table></div>
+    <div class="callout"><b>Who sets the figures</b>The targets, the ramp-up length, the error weights and the quality target are set by your Manager in <i>Targets &amp; rules</i>.</div>
+
+    <h2 id="history"><span class="n">6</span>My work history</h2>
+    <p class="note">The <b>Days</b> table lists each day of the month. Click a day to see its rows below.</p>
+    <div class="grid c2">
+      <div class="card"><b>Days table</b>
+        <p style="margin:6px 0 8px">Work date, functions with their %, work done, target, Production %, audited, errors and Quality %.</p>
+        <span class="pill wait">Late</span> <span class="pill part">Ramp-up</span> <span class="pill part">hrs downtime</span>
+        <p style="margin:8px 0 0;color:var(--muted);font-size:13px">Marks that can appear beside the date.</p></div>
+      <div class="card"><b>Rows of the chosen day</b>
+        <p style="margin:6px 0 8px">Practice and function, reference ID, status or count, shared folder path, and the audit result.</p>
+        <p style="margin:0;color:var(--muted);font-size:13px">Filter: All rows &middot; Picked for audit &middot; With an error</p></div>
+    </div>
+
+    <div class="sample">
+      <div class="sample-tag">Sample &middot; example figures only</div>
+      <p class="cap">Days</p>
+      <div class="tablewrap"><table><thead><tr><th>Work date</th><th>Functions</th><th class="r">Work done</th><th class="r">Target</th><th class="r">Production %</th><th class="r">Audited</th><th class="r">Errors</th><th class="r">Quality %</th></tr></thead><tbody>
+        <tr><td>Wed, 16 Dec 2026</td><td>Charge Entry (95.0%)</td><td class="r">148</td><td class="r">156</td><td class="r a">95.0%</td><td class="r" style="color:var(--muted)">Pending</td><td class="r">&ndash;</td><td class="r">&ndash;</td></tr>
+        <tr class="sel"><td>Tue, 15 Dec 2026</td><td>Charge Entry (98.0%), AR Follow-up (96.0%)</td><td class="r">152</td><td class="r">157</td><td class="r a">97.0%</td><td class="r">16</td><td class="r">1</td><td class="r a">96.9%</td></tr>
+        <tr><td>Mon, 14 Dec 2026 <span class="pill wait">Late</span> <span class="pill part">1.5 hrs downtime</span></td><td>Charge Entry (83.0%)</td><td class="r">105</td><td class="r">127</td><td class="r re">83.0%</td><td class="r">11</td><td class="r">0</td><td class="r g">100.0%</td></tr>
+      </tbody></table></div>
+      <p class="cap" style="margin-top:14px">Work on Tue, 15 Dec 2026</p>
+      <div class="tablewrap"><table><thead><tr><th>Practice &middot; Function</th><th>Reference ID</th><th>Status / count</th><th>Shared folder path</th><th>Audit result</th><th></th></tr></thead><tbody>
+        <tr><td>Practice A &middot; BHPN Billing</td><td style="color:var(--muted)">Bulk work</td><td>240 records &middot; 3 hrs</td><td style="font-size:12.5px">\\share\ABA\2026-12-15\bhpn.xlsx</td><td><span class="pill yes">No error</span></td><td></td></tr>
+        <tr><td>Practice A &middot; Charge Entry</td><td>CLM-104522 <span style="color:var(--muted);font-size:12px">Claim ID</span></td><td>Completed</td><td>&ndash;</td><td><span class="pill wait">Non-Fatal error</span></td><td class="r"><span class="btnm">Details</span> <span class="btnm primary">Dispute</span></td></tr>
+        <tr><td>Practice A &middot; Charge Entry</td><td>CLM-104523 <span style="color:var(--muted);font-size:12px">Claim ID</span></td><td>Completed</td><td>&ndash;</td><td><span class="pill part">Picked for audit</span></td><td></td></tr>
+        <tr><td>Practice B &middot; AR Follow-up</td><td>ENC-88317 <span style="color:var(--muted);font-size:12px">Encounter ID</span></td><td>Pending</td><td>&ndash;</td><td style="color:var(--muted)">Not sampled</td><td></td></tr>
+      </tbody></table></div>
+    </div>
+    <p class="note" style="margin-top:18px"><b>The audit result of a row</b></p>
+    <div class="tablewrap"><table><thead><tr><th style="width:300px">Audit result</th><th>Meaning</th></tr></thead><tbody>
+      <tr><td>Not sampled</td><td>The row was not picked for audit.</td></tr>
+      <tr><td><span class="pill part">Picked for audit</span></td><td>Waiting for the auditor.</td></tr>
+      <tr><td><span class="pill yes">No error</span></td><td>Audited and correct.</td></tr>
+      <tr><td><span class="pill bad">Fatal error</span> <span class="pill wait">Non-Fatal error</span></td><td>An error was recorded.</td></tr>
+      <tr><td><span class="pill yes">Error removed (dispute accepted)</span></td><td>Your dispute was accepted.</td></tr>
+      <tr><td><span class="pill part">Disputed</span></td><td>A dispute is waiting for review.</td></tr>
+    </tbody></table></div>
+    <div class="callout"><b>Details and Dispute</b>On a row with an error, <i>Details</i> shows the error area, category and classification, the auditor and their comment. <i>Dispute</i> appears while the dispute window is open; the Disputes topic covers that.</div>
+
+    <h2 id="roles"><span class="n">7</span>What each role sees</h2>
+    <div class="tablewrap"><table><tbody>
+      <tr><td style="width:240px"><span class="pill role" style="--c:#2563eb">Member</span> <span class="pill role" style="--c:#0d9488">TL</span></td><td>Their own dashboard and work history.</td></tr>
+      <tr><td><span class="pill role" style="--c:#0d9488">TL</span></td><td>Can also open a team member's dashboard and history from the Team screen.</td></tr>
+      <tr><td><span class="pill role" style="--c:#be185d">QA Lead</span> <span class="pill role" style="--c:#7c3aed">Quality Manager</span></td><td>When viewing others, they see quality figures only, and only the work picked for audit.</td></tr>
+    </tbody></table></div>
+
+    <footer>ABA Production &amp; Quality Tracker &middot; Tutorial &middot; The app holds no patient details.</footer>
+  </main>
+</div>
+</body>
+</html>

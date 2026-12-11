@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Team &amp; reports - ABA Tracker Tutorial</title>
+<link rel="stylesheet" href="style.css?v=13">
+</head>
+<body>
+<div class="layout">
+  <aside class="side">
+    <div class="brand"><div class="logo">A</div><div>ABA Tracker<small>Tutorial</small></div></div>
+    <h4>Topics</h4>
+    <a href="index.html">Home</a>
+    <a href="workflow.html">How it all fits</a>
+    <a href="signin.html">Signing in</a>
+    <a href="roles.html">Roles &amp; permissions</a>
+    <a href="upload.html">Uploading work</a>
+    <a href="dashboard.html">Dashboard &amp; history</a>
+    <a href="audit.html">Audit</a>
+    <a href="disputes.html">Disputes</a>
+    <a class="on" href="team.html">Team &amp; reports</a>
+    <a class="sub" href="#team">1. The Team page</a>
+    <a class="sub" href="#parts">2. What each part tells you</a>
+    <a class="sub" href="#member">3. Looking at one member</a>
+    <a class="sub" href="#reports">4. Reports</a>
+    <a class="sub" href="#list">5. The reports</a>
+    <a class="sub" href="#roles">6. What each role sees</a>
+    <a href="admin.html">Admin set-up</a>
+  </aside>
+  <main>
+    <div class="crumb"><a href="index.html">Tutorial</a> / Team &amp; reports</div>
+    <h1>Team &amp; reports</h1>
+    <p class="lead">The Team page shows how a whole team is doing this month, member by member. Reports give the same data as tables that you can view on screen or export to Excel.</p>
+    <p class="note"><span class="pill role" style="--c:#0d9488">TL</span> <span class="pill role" style="--c:#be185d">QA Lead</span> <span class="pill role" style="--c:#7c3aed">Quality Manager</span> <span class="pill role" style="--c:#111827">Manager</span> &nbsp;Menu: <b>Team</b> and <b>Reports</b></p>
+
+    <h2 id="team"><span class="n">1</span>The Team page</h2>
+    <p class="note">Pick the month at the top right. Roles that see all teams can also pick a team, or leave it on <i>All teams</i>.</p>
+    <div class="sample">
+      <div class="sample-tag">Sample &middot; the Team page</div>
+      <div class="grid c4">
+        <div class="card tile"><div class="lbl">Team Production %</div><div class="val a">96.3%</div><div class="hint">Average of the members' Production %</div></div>
+        <div class="card tile"><div class="lbl">Team Quality %</div><div class="val g">98.4%</div><div class="hint">Target 98% &middot; 21 errors in 1,010 audited</div></div>
+        <div class="card tile"><div class="lbl">Waiting for audit</div><div class="val">64</div><div class="hint">Items picked but not audited yet</div></div>
+        <div class="card tile"><div class="lbl">Disputes to review</div><div class="val a">2</div><div class="hint">Open Disputes</div></div>
+      </div>
+      <div class="callout warn" style="margin:14px 0 0"><b>No upload for Tue, 15 Dec 2026:</b> Fourth Member</div>
+      <div class="card" style="margin-top:14px"><b>Team Production % by day</b><div class="bars"><div class="bar"><span class="v">95%</span><i class="a" style="height:105px"></i><span class="l">1</span></div><div class="bar"><span class="v">99%</span><i class="a" style="height:109px"></i><span class="l">2</span></div><div class="bar"><span class="v">101%</span><i class="g" style="height:111px"></i><span class="l">3</span></div><div class="bar"><span class="v">92%</span><i class="a" style="height:101px"></i><span class="l">4</span></div><div class="bar"><span class="v">97%</span><i class="a" style="height:107px"></i><span class="l">7</span></div><div class="bar"><span class="v">94%</span><i class="a" style="height:103px"></i><span class="l">8</span></div><div class="bar"><span class="v">103%</span><i class="g" style="height:113px"></i><span class="l">9</span></div><div class="bar"><span class="v">96%</span><i class="a" style="height:106px"></i><span class="l">10</span></div><div class="bar"><span class="v">98%</span><i class="a" style="height:108px"></i><span class="l">11</span></div><div class="bar"><span class="v">89%</span><i class="r" style="height:98px"></i><span class="l">14</span></div><div class="bar"><span class="v">96%</span><i class="a" style="height:106px"></i><span class="l">15</span></div><div class="bar"><span class="v">95%</span><i class="a" style="height:105px"></i><span class="l">16</span></div></div></div>
+      <p class="cap" style="margin-top:14px">Members</p>
+    <div class="tablewrap"><table><thead><tr><th>Member</th><th class="r">Production %</th><th class="r">Quality %</th><th class="r">Work done</th><th class="r">Days uploaded</th><th class="r">Missing uploads</th><th class="r">Audited</th><th class="r">Errors</th><th></th></tr></thead><tbody>
+<tr><td>Sample Member<span class="help">ASP0000 &middot; Member</span></td><td class="r"><span class="g">101.2%</span></td><td class="r"><span class="g">99.1%</span></td><td class="r">1,920</td><td class="r">12</td><td class="r">0</td><td class="r">192</td><td class="r">2</td><td><span class="btnm">Dashboard</span> <span class="btnm">Work</span></td></tr>
+<tr><td>Another Member<span class="help">ASP0001 &middot; Member</span></td><td class="r"><span class="a">96.4%</span></td><td class="r"><span class="a">97.2%</span></td><td class="r">1,842</td><td class="r">12</td><td class="r">0</td><td class="r">186</td><td class="r">7</td><td><span class="btnm">Dashboard</span> <span class="btnm">Work</span></td></tr>
+<tr><td>Third Member <span class="pill part">Ramp-up</span><span class="help">ASP0002 &middot; Member</span></td><td class="r"><span class="a">98.0%</span></td><td class="r"><span class="g">98.9%</span></td><td class="r">930</td><td class="r">12</td><td class="r">0</td><td class="r">94</td><td class="r">1</td><td><span class="btnm">Dashboard</span> <span class="btnm">Work</span></td></tr>
+<tr><td>Fourth Member<span class="help">ASP0003 &middot; Member</span></td><td class="r"><span class="re">89.6%</span></td><td class="r"><span class="re">86.0%</span></td><td class="r">1,655</td><td class="r">11</td><td class="r"><span class="a">1</span></td><td class="r">168</td><td class="r">11</td><td><span class="btnm">Dashboard</span> <span class="btnm">Work</span></td></tr>
+</tbody></table></div>
+
+    </div>
+
+    <h2 id="parts"><span class="n">2</span>What each part tells you</h2>
+    <div class="tablewrap"><table><tbody>
+<tr><td style="width:240px"><b>Team Production %</b></td><td>The average of the members' Production % for the month.</td></tr>
+<tr><td style="width:240px"><b>Team Quality %</b></td><td>The team's Quality %, with the target, the errors and the items audited.</td></tr>
+<tr><td style="width:240px"><b>Waiting for audit</b></td><td>Items picked for audit but not audited yet.</td></tr>
+<tr><td style="width:240px"><b>Disputes to review</b></td><td>Disputes waiting for a reviewer. Reviewers get a link to the Disputes page.</td></tr>
+<tr><td style="width:240px"><b>No upload for &hellip;</b></td><td>A warning naming the members who did not upload for the last working day.</td></tr>
+<tr><td style="width:240px"><b>Team Production % by day</b></td><td>One bar for each day, with the number who uploaded.</td></tr>
+<tr><td style="width:240px"><b>Members</b></td><td>One line per member. Click a column heading to sort by it; click again to reverse.</td></tr>
+<tr><td style="width:240px"><b>Missing uploads</b></td><td>Working days in the month with no upload. Leave and holidays are not counted.</td></tr>
+<tr><td style="width:240px"><b>Ramp-up</b></td><td>Marks a new member whose targets are reduced for now.</td></tr>
+</tbody></table></div>
+    <div class="callout"><b>Colours</b>The percentages use the same green, amber and red as the dashboard. See <a href="dashboard.html">Dashboard &amp; history</a>.</div>
+
+    <h2 id="member"><span class="n">3</span>Looking at one member</h2>
+    <div class="grid c2">
+      <div class="card"><b>Dashboard button</b><p style="margin:6px 0 0">Opens that member's dashboard, exactly as they see it, for the month.</p></div>
+      <div class="card"><b>Work button</b><p style="margin:6px 0 0">Opens that member's work history: each day, its rows and the audit results.</p></div>
+    </div>
+    <div class="callout"><b>You look, you do not act for them</b>The Dispute button shows only to the member on their own rows. A TL who needs to upload for a member uses <a href="upload.html">Upload work</a>.</div>
+
+    <h2 id="reports"><span class="n">4</span>Reports</h2>
+    <p class="note">Choose a report, the dates and any filters. <b>View report</b> shows it on screen; <b>Export to Excel</b> downloads it.</p>
+    <div class="sample">
+      <div class="sample-tag">Sample &middot; the Reports page (columns shortened)</div>
+      <div class="card">
+        <div class="grid c4">
+          <div><p class="cap" style="margin:0 0 4px">Report</p><div class="inp">Team monthly summary &#9662;</div></div>
+          <div><p class="cap" style="margin:0 0 4px">From</p><div class="inp">2026-12-01</div></div>
+          <div><p class="cap" style="margin:0 0 4px">To</p><div class="inp">2026-12-16</div></div>
+          <div><p class="cap" style="margin:0 0 4px">Team</p><div class="inp">All teams &#9662;</div></div>
+        </div>
+        <div style="margin-top:12px"><span class="btnm primary">View report</span> <span class="btnm">Export to Excel</span> &nbsp; <span class="btnm">Today</span> <span class="btnm">Last 7 days</span> <span class="btnm">This month</span></div>
+        <p style="color:var(--muted);font-size:12.5px;margin:10px 0 0">Production % and Quality % for every member over the dates chosen.</p>
+      </div>
+      <p class="cap" style="margin-top:14px">Team monthly summary &middot; 4 rows</p>
+    <div class="tablewrap"><table><thead><tr><th>Employee ID</th><th>Employee Name</th><th>Team</th><th class="r">Days uploaded</th><th class="r">Work done</th><th class="r">Production %</th><th class="r">Audited</th><th class="r">Errors</th><th class="r">Quality %</th></tr></thead><tbody>
+<tr><td>ASP0000</td><td>Sample Member</td><td>Sample Team</td><td class="r">12</td><td class="r">1,920</td><td class="r">101.2</td><td class="r">192</td><td class="r">2</td><td class="r">99.1</td></tr>
+<tr><td>ASP0001</td><td>Another Member</td><td>Sample Team</td><td class="r">12</td><td class="r">1,842</td><td class="r">96.4</td><td class="r">186</td><td class="r">7</td><td class="r">97.2</td></tr>
+<tr><td>ASP0002</td><td>Third Member</td><td>Sample Team</td><td class="r">12</td><td class="r">930</td><td class="r">98.0</td><td class="r">94</td><td class="r">1</td><td class="r">98.9</td></tr>
+<tr><td>ASP0003</td><td>Fourth Member</td><td>Sample Team</td><td class="r">11</td><td class="r">1,655</td><td class="r">89.6</td><td class="r">168</td><td class="r">11</td><td class="r">86.0</td></tr>
+</tbody></table></div>
+
+    </div>
+    <div class="tablewrap"><table><tbody>
+<tr><td style="width:240px"><b>Dates</b></td><td><i>From</i> and <i>To</i>, or the quick buttons <b>Today</b>, <b>Last 7 days</b> and <b>This month</b>.</td></tr>
+<tr><td style="width:240px"><b>Team and Member</b></td><td>Narrow the report to one team or one member.</td></tr>
+<tr><td style="width:240px"><b>Practice, Process, Function</b></td><td>Shown for the reports about work, errors and disputes. Choose a practice first, then a function.</td></tr>
+<tr><td style="width:240px"><b>On screen</b></td><td>The first 2,000 rows. Export to Excel to get all of them.</td></tr>
+</tbody></table></div>
+
+    <h2 id="list"><span class="n">5</span>The reports</h2>
+    <div class="tablewrap"><table><thead><tr><th>Report</th><th>What it gives</th><th>Who gets it</th></tr></thead><tbody>
+<tr><td><b>Member daily report</b></td><td>Each day's work, target and Production % for a member, by function.</td><td><span class="pill role" style="--c:#0d9488">TL</span> <span class="pill role" style="--c:#111827">Manager</span></td></tr>
+<tr><td><b>Team monthly summary</b></td><td>Production % and Quality % for every member over the dates chosen.</td><td><span class="pill role" style="--c:#0d9488">TL</span> <span class="pill role" style="--c:#be185d">QA Lead</span> <span class="pill role" style="--c:#7c3aed">Quality Manager</span> <span class="pill role" style="--c:#111827">Manager</span></td></tr>
+<tr><td><b>Audit error report</b></td><td>Errors by member, function, error category and Fatal / Non-Fatal.</td><td><span class="pill role" style="--c:#0d9488">TL</span> <span class="pill role" style="--c:#be185d">QA Lead</span> <span class="pill role" style="--c:#7c3aed">Quality Manager</span> <span class="pill role" style="--c:#111827">Manager</span></td></tr>
+<tr><td><b>Missing uploads</b></td><td>Who has not uploaded for a working day.</td><td><span class="pill role" style="--c:#0d9488">TL</span> <span class="pill role" style="--c:#111827">Manager</span></td></tr>
+<tr><td><b>Dispute log</b></td><td>Disputes raised, who decided, and the outcome.</td><td><span class="pill role" style="--c:#0d9488">TL</span> <span class="pill role" style="--c:#be185d">QA Lead</span> <span class="pill role" style="--c:#7c3aed">Quality Manager</span> <span class="pill role" style="--c:#111827">Manager</span></td></tr>
+<tr><td><b>QA productivity</b></td><td>Audits completed by each QA against the QA target. Listed only when <i>Track QA productivity</i> is switched on.</td><td><span class="pill role" style="--c:#0d9488">TL</span> <span class="pill role" style="--c:#be185d">QA Lead</span> <span class="pill role" style="--c:#7c3aed">Quality Manager</span> <span class="pill role" style="--c:#111827">Manager</span></td></tr>
+<tr><td><b>Settings change log</b></td><td>Who changed which setting, when, and the old and new values.</td><td><span class="pill role" style="--c:#111827">Manager</span></td></tr>
+</tbody></table></div>
+
+    <h2 id="roles"><span class="n">6</span>What each role sees</h2>
+    <div class="tablewrap"><table><thead><tr><th>Role</th><th>Team page</th><th>Reports</th></tr></thead><tbody>
+<tr><td><span class="pill role" style="--c:#2563eb">Member</span></td><td>No Team menu</td><td>No Reports menu</td></tr>
+<tr><td><span class="pill role" style="--c:#0d9488">TL</span></td><td>Own team: production and quality</td><td>Own team's data</td></tr>
+<tr><td><span class="pill role" style="--c:#c2410c">QA</span></td><td>No Team menu</td><td>No Reports menu</td></tr>
+<tr><td><span class="pill role" style="--c:#be185d">QA Lead</span></td><td>All teams: quality only</td><td>All teams: quality reports</td></tr>
+<tr><td><span class="pill role" style="--c:#7c3aed">Quality Manager</span></td><td>All teams: quality only</td><td>All teams: quality reports</td></tr>
+<tr><td><span class="pill role" style="--c:#111827">Manager</span></td><td>All teams: production and quality</td><td>All teams: every report</td></tr>
+</tbody></table></div>
+    <div class="callout"><b>Quality only</b>A role without the production permission does not see the Production %, Work done and Missing uploads columns, the day-by-day chart, or the production reports.</div>
+
+    <footer>ABA Production &amp; Quality Tracker &middot; Tutorial &middot; The app holds no patient details.</footer>
+  </main>
+</div>
+</body>
+</html>

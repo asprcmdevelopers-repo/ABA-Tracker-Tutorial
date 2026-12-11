@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Audit - ABA Tracker Tutorial</title>
+<link rel="stylesheet" href="style.css?v=13">
+</head>
+<body>
+<div class="layout">
+  <aside class="side">
+    <div class="brand"><div class="logo">A</div><div>ABA Tracker<small>Tutorial</small></div></div>
+    <h4>Topics</h4>
+    <a href="index.html">Home</a>
+    <a href="workflow.html">How it all fits</a>
+    <a href="signin.html">Signing in</a>
+    <a href="roles.html">Roles &amp; permissions</a>
+    <a href="upload.html">Uploading work</a>
+    <a href="dashboard.html">Dashboard &amp; history</a>
+    <a class="on" href="audit.html">Audit</a>
+    <a class="sub" href="#steps">1. The four steps</a>
+    <a class="sub" href="#screen">2. The Audit screen</a>
+    <a class="sub" href="#sample">3. How the sample is picked</a>
+    <a class="sub" href="#file">4. The audit file</a>
+    <a class="sub" href="#rules">5. Rules to remember</a>
+    <a class="sub" href="#after">6. After you upload</a>
+    <a class="sub" href="#messages">7. Common messages</a>
+    <a class="sub" href="#roles">8. What each role does</a>
+    <a href="disputes.html">Disputes</a>
+    <a href="team.html">Team &amp; reports</a>
+    <a href="admin.html">Admin set-up</a>
+  </aside>
+  <main>
+    <div class="crumb"><a href="index.html">Tutorial</a> / Audit</div>
+    <h1>Audit</h1>
+    <p class="lead">Each day a sample of every member's work is picked at random. The auditor downloads it as an Excel file, records the result of each row, and uploads the file. The results then show on the member's dashboard and work history.</p>
+    <p class="note"><span class="pill role" style="--c:#c2410c">QA</span> <span class="pill role" style="--c:#be185d">QA Lead</span> <span class="pill role" style="--c:#7c3aed">Quality Manager</span> &nbsp;Menu: <b>Audit</b></p>
+
+    <h2 id="steps"><span class="n">1</span>The four steps</h2>
+    <div class="grid c4">
+      <div class="card flow"><span class="order">1</span><h3>Create sample</h3>
+        <p>Click <b>Create sample</b> on a work date.</p>
+        <div class="does">The app picks the rows to audit, at random.</div></div>
+      <div class="card flow"><span class="order">2</span><h3>Download</h3>
+        <p>Click <b>Download</b> on that date, or <b>Download everything waiting</b>.</p>
+        <div class="does">The app gives you the Excel audit file.</div></div>
+      <div class="card flow"><span class="order">3</span><h3>Audit in Excel</h3>
+        <p>Check each row and fill in the result.</p>
+        <div class="does">Nothing happens in the app yet; the file is on your computer.</div></div>
+      <div class="card flow"><span class="order">4</span><h3>Upload results</h3>
+        <p>Click <b>Upload audit results</b> and choose the file.</p>
+        <div class="does">The app records the results and tells the members about errors.</div></div>
+    </div>
+
+    <h2 id="screen"><span class="n">2</span>The Audit screen</h2>
+    <p class="note">The <b>Last 30 days</b> table has one line for each work date.</p>
+    <div class="sample">
+      <div class="sample-tag">Sample &middot; example figures only</div>
+      <p class="cap">Last 30 days</p>
+      <div class="tablewrap"><table><thead><tr><th>Work date</th><th class="r">Members</th><th class="r">Rows uploaded</th><th class="r">In sample</th><th class="r">Audited</th><th class="r">Waiting</th><th class="r">Errors</th><th></th></tr></thead><tbody>
+        <tr><td>Wed, 16 Dec 2026 <span class="pill wait">No sample yet</span></td><td class="r">38</td><td class="r">5,412</td><td class="r">0</td><td class="r">0</td><td class="r">0</td><td class="r">0</td><td class="r"><span class="btnm">Create sample</span></td></tr>
+        <tr><td>Tue, 15 Dec 2026 <span class="pill part">In progress</span></td><td class="r">40</td><td class="r">5,836</td><td class="r">590</td><td class="r">412</td><td class="r">178</td><td class="r">9</td><td class="r"><span class="btnm">Top up sample</span> <span class="btnm">Download</span> <span class="btnm">View</span></td></tr>
+        <tr><td>Mon, 14 Dec 2026 <span class="pill yes">Done</span></td><td class="r">39</td><td class="r">5,604</td><td class="r">566</td><td class="r">566</td><td class="r">0</td><td class="r">14</td><td class="r"><span class="btnm">Top up sample</span> <span class="btnm">Download</span> <span class="btnm">View</span></td></tr>
+      </tbody></table></div>
+    </div>
+    <div class="sample">
+      <div class="sample-tag">Sample &middot; the View window</div>
+      <p class="cap">Audit sample for Tue, 15 Dec 2026</p>
+      <div class="tablewrap"><table><thead><tr><th>Member</th><th>Practice &middot; Function</th><th>Reference ID</th><th>Result</th><th>Auditor</th></tr></thead><tbody>
+        <tr><td>Sample Member<span class="help">ASP0000</span></td><td>Practice A &middot; Charge Entry</td><td>CLM-104522</td><td><span class="pill bad">Non-Fatal</span><span class="help">Coding</span></td><td>Sample Auditor</td></tr>
+        <tr><td>Sample Member<span class="help">ASP0000</span></td><td>Practice A &middot; Charge Entry</td><td>CLM-104530</td><td><span class="pill yes">No error</span></td><td>Sample Auditor</td></tr>
+        <tr><td>Sample Member<span class="help">ASP0000</span></td><td>Practice A &middot; BHPN Billing</td><td>Bulk &middot; 240 records</td><td><span class="pill bad">0 Fatal &middot; 1 Non-Fatal of 24</span><span class="help">Data entry</span></td><td>Sample Auditor</td></tr>
+        <tr><td>Another Member<span class="help">ASP0001</span></td><td>Practice B &middot; AR Follow-up</td><td>ENC-88317</td><td><span class="pill bad">Fatal</span> <span class="pill part">Disputed</span><span class="help">Follow-up</span></td><td>Sample Auditor</td></tr>
+        <tr><td>Another Member<span class="help">ASP0001</span></td><td>Practice B &middot; AR Follow-up</td><td>ENC-88340</td><td><span class="pill part">Waiting</span></td><td>&ndash;</td></tr>
+      </tbody></table></div>
+    </div>
+    <p class="note" style="margin-top:18px"><b>What each column means</b></p>
+    <div class="tablewrap"><table><thead><tr><th style="width:240px">Column</th><th>Meaning</th></tr></thead><tbody>
+      <tr><td>Work date</td><td>With its state: <span class="pill wait">No sample yet</span> <span class="pill part">In progress</span> <span class="pill yes">Done</span></td></tr>
+      <tr><td>Members</td><td>How many members uploaded work that day.</td></tr>
+      <tr><td>Rows uploaded</td><td>All work rows for the day.</td></tr>
+      <tr><td>In sample</td><td>Rows picked for audit.</td></tr>
+      <tr><td>Audited / Waiting</td><td>Rows with a result, and rows still to do.</td></tr>
+      <tr><td>Errors</td><td>Errors recorded.</td></tr>
+    </tbody></table></div>
+    <div class="callout"><b>Buttons on each line</b><i>Create sample</i> (or <i>Top up sample</i>), <i>Download</i>, and <i>View</i>, which lists the sample with each row's result and auditor.</div>
+
+    <h2 id="sample"><span class="n">3</span>How the sample is picked</h2>
+    <div class="grid c2">
+      <div class="card"><b>Item-level work</b><p style="margin:6px 0 0">A set share of each member's item-level work for the day, with a minimum number of items, picked at random. The Audit screen shows the current share and minimum.</p></div>
+      <div class="card"><b>Bulk work</b><p style="margin:6px 0 0">Bulk-audited functions, such as BHPN Billing, are always included.</p></div>
+      <div class="card"><b>Top up sample</b><p style="margin:6px 0 0">Adds work that was uploaded after the sample was created. It never changes what was already picked.</p></div>
+      <div class="card"><b>Future dates</b><p style="margin:6px 0 0">A sample cannot be created for a date in the future.</p></div>
+    </div>
+
+    <p class="note" style="margin-top:22px"><b>How many rows are picked</b></p>
+    <div class="tablewrap"><table><thead><tr><th>Setting</th><th>Today's value</th><th>Where it is set</th></tr></thead><tbody>
+      <tr><td>Audit sample size</td><td><b>10%</b> of each member's item-level rows for the day</td><td>Admin &gt; Targets &amp; rules &gt; Audit</td></tr>
+      <tr><td>Minimum items</td><td>At least <b>1</b> per member per day, when they have any work</td><td>Admin &gt; Targets &amp; rules &gt; Audit</td></tr>
+      <tr><td>Bulk-audited functions</td><td>Always included, every bulk entry</td><td>Admin &gt; Practices &amp; targets (the audit setting of each function)</td></tr>
+      <tr><td>Track QA productivity</td><td>Off</td><td>Admin &gt; Targets &amp; rules &gt; Audit</td></tr>
+    </tbody></table></div>
+    <div class="grid c2" style="margin-top:14px">
+      <div class="card"><b>The count is per member, per day</b>
+        <p style="margin:6px 0 0">The share is worked out on each member's own rows and is always <b>rounded up</b>. The rows are then chosen at random from that member's item-level work.</p></div>
+      <div class="card"><b>Bulk work is different</b>
+        <p style="margin:6px 0 0">It is not sampled by percentage. Each bulk entry of a bulk-audited function goes into the sample, and the auditor decides how many of its records to check.</p></div>
+    </div>
+    <div class="sample">
+      <div class="sample-tag">Worked example &middot; 10% with a minimum of 1</div>
+      <div class="tablewrap"><table><thead><tr><th>Member's item-level rows that day</th><th class="r">10% of the rows</th><th class="r">Rows picked</th><th>Why</th></tr></thead><tbody>
+        <tr><td>148</td><td class="r">14.8</td><td class="r"><b>15</b></td><td>Rounded up</td></tr>
+        <tr><td>60</td><td class="r">6.0</td><td class="r"><b>6</b></td><td>Exact</td></tr>
+        <tr><td>4</td><td class="r">0.4</td><td class="r"><b>1</b></td><td>Rounded up; also the minimum</td></tr>
+        <tr><td>0 (bulk work only)</td><td class="r">&ndash;</td><td class="r"><b>0</b></td><td>Only their bulk entries are included</td></tr>
+      </tbody></table></div>
+      <p class="cap" style="margin:14px 0 0;font-weight:400">Top up: if the member with 148 rows uploads 30 more, 10% of 178 is 17.8, so 18 are wanted. 15 are already picked, so <b>3 more</b> are added.</p>
+    </div>
+    <div class="callout"><b>These are today's values</b>A Manager can change the sample size and the minimum in <i>Targets &amp; rules</i>. The Audit screen always shows the figures in use.</div>
+
+    <h2 id="file"><span class="n">4</span>The audit file</h2>
+    <p class="note">The file has two sheets. Fill in only the result columns, and leave the rest as downloaded.</p>
+    <div class="grid c2">
+      <div class="card role" style="--c:#c2410c">
+        <h3>Quality Audit</h3>
+        <div class="who">Item-level work. One row per claim.</div>
+        <table class="mini"><tbody>
+          <tr><td><b>Error Found</b></td><td><b>Yes</b> or <b>No</b>. Leave blank if you have not audited the row yet.</td></tr>
+          <tr><td><b>Fatal / Non-Fatal</b></td><td>Required when an error is found.</td></tr>
+          <tr><td><b>Area of Error, Error Category, Error Classification</b></td><td>Required when an error is found. Pick from the lists.</td></tr>
+          <tr><td><b>Auditor Comments</b></td><td>Optional, up to 1,000 characters.</td></tr>
+        </tbody></table>
+      </div>
+      <div class="card role" style="--c:#be185d">
+        <h3>Bulk Audit</h3>
+        <div class="who">Bulk work. One row per total.</div>
+        <table class="mini"><tbody>
+          <tr><td><b>Records Checked</b></td><td>How many records you checked. Leave blank if not audited yet.</td></tr>
+          <tr><td><b>Fatal Errors, Non-Fatal Errors</b></td><td>The number of each found.</td></tr>
+          <tr><td><b>Area of Error, Error Category, Error Classification</b></td><td>Required when there are errors.</td></tr>
+          <tr><td><b>Auditor Comments</b></td><td>Optional.</td></tr>
+        </tbody></table>
+      </div>
+    </div>
+    <div class="sample">
+      <div class="sample-tag">Sample &middot; how the audit file looks</div>
+      <p class="cap">Sheet: Quality Audit <span style="font-weight:400">&middot; the coloured columns are the ones you fill in</span></p>
+      <div class="tablewrap"><table class="xl"><thead><tr><th class="opt">Audit Key</th><th class="opt">Work Date</th><th class="opt">Employee Name</th><th class="opt">Function</th><th class="opt">Reference ID</th><th>Error Found</th><th>Area of Error</th><th>Error Category</th><th>Error Classification</th><th>Fatal / Non-Fatal</th><th>Auditor Comments</th></tr></thead><tbody>
+        <tr><td>A20481</td><td>2026-12-15</td><td>Sample Member</td><td>Charge Entry</td><td>CLM-104522</td><td class="f">Yes</td><td class="f">Charge Entry</td><td class="f">Coding</td><td class="f">Wrong modifier</td><td class="f">Non-Fatal</td><td class="f">Modifier missing on line 2</td></tr>
+        <tr><td>A20482</td><td>2026-12-15</td><td>Sample Member</td><td>Charge Entry</td><td>CLM-104530</td><td class="f">No</td><td class="f"></td><td class="f"></td><td class="f"></td><td class="f"></td><td class="f"></td></tr>
+        <tr><td>A20483</td><td>2026-12-15</td><td>Sample Member</td><td>Charge Entry</td><td>CLM-104541</td><td class="f"></td><td class="f"></td><td class="f"></td><td class="f"></td><td class="f"></td><td class="f" style="color:var(--muted)">blank = not audited yet</td></tr>
+      </tbody></table></div>
+      <p class="cap" style="margin-top:14px">Sheet: Bulk Audit</p>
+      <div class="tablewrap"><table class="xl"><thead><tr><th class="opt">Audit Key</th><th class="opt">Work Date</th><th class="opt">Employee Name</th><th class="opt">Function</th><th class="opt">Records Worked</th><th>Records Checked</th><th>Fatal Errors</th><th>Non-Fatal Errors</th><th>Area of Error</th><th>Error Category</th><th>Error Classification</th><th>Auditor Comments</th></tr></thead><tbody>
+        <tr><td>A20490</td><td>2026-12-15</td><td>Sample Member</td><td>BHPN Billing</td><td>240</td><td class="f">24</td><td class="f">0</td><td class="f">1</td><td class="f">Billing</td><td class="f">Data entry</td><td class="f">Wrong date of service</td><td class="f"></td></tr>
+      </tbody></table></div>
+    </div>
+    <div class="callout"><b>Audit Date and Auditor ID</b>Both are also in the file. When Audit Date is empty, today is used. When Auditor ID is empty, you are the auditor; fill it in when you upload for another auditor.</div>
+
+    <h2 id="rules"><span class="n">5</span>Rules to remember</h2>
+    <div class="tablewrap"><table><tbody>
+      <tr><td style="width:240px"><b>Do not change the Audit Key</b></td><td>It ties each row to the work in the app.</td></tr>
+      <tr><td><b>Blank means "not yet"</b></td><td>Rows left blank stay waiting, so you can upload a partly finished file and continue later.</td></tr>
+      <tr><td><b>Not your own work</b></td><td>A person cannot audit their own work.</td></tr>
+      <tr><td><b>A disputed result is locked</b></td><td>Once the member has raised a dispute, the result can no longer be changed here.</td></tr>
+      <tr><td><b>Correcting a result</b></td><td>Upload the file again with the corrected row, as long as it has no dispute.</td></tr>
+    </tbody></table></div>
+    <div class="callout warn"><b>No patient details</b>Do not write a patient name, date of birth or any other patient detail in Auditor Comments.</div>
+
+    <h2 id="after"><span class="n">6</span>After you upload</h2>
+    <p class="note">The screen shows three numbers for the file you uploaded.</p>
+    <div class="sample">
+      <div class="sample-tag">Sample &middot; example figures only</div>
+      <div class="card"><b>Audit results uploaded</b>
+        <p style="margin:8px 0 12px"><b>411</b> recorded &middot; <b>178</b> left blank (still waiting) &middot; <b class="re">1</b> with a problem</p>
+        <div class="tablewrap" style="box-shadow:none"><table><thead><tr><th>Sheet</th><th class="r">Row</th><th>Column</th><th>What is wrong</th></tr></thead><tbody>
+          <tr><td>Quality Audit</td><td class="r">57</td><td>Fatal / Non-Fatal</td><td>Fatal / Non-Fatal is required when an error is found.</td></tr>
+        </tbody></table></div></div>
+    </div>
+    <div class="tablewrap" style="margin-top:18px"><table><tbody>
+      <tr><td style="width:240px"><b>Recorded</b></td><td>Results saved.</td></tr>
+      <tr><td><b>Left blank</b></td><td>Rows still waiting to be audited.</td></tr>
+      <tr><td><b>With a problem</b></td><td>Not saved. Each is listed with the sheet, row, column and what is wrong; fix it in the file and upload again.</td></tr>
+    </tbody></table></div>
+    <div class="callout"><b>What the member sees</b>Each member with a new error is told, and from then the dispute window runs for that error.</div>
+
+    <h2 id="messages"><span class="n">7</span>Common messages</h2>
+    <div class="tablewrap"><table><thead><tr><th>Message</th><th>What to do</th></tr></thead><tbody>
+      <tr><td>This is not an audit file downloaded from this application</td><td>Download the audit file again and use it.</td></tr>
+      <tr><td>The Audit Key was changed or is not known</td><td>Download the file again. Do not edit that column.</td></tr>
+      <tr><td>Error Found must be Yes or No</td><td>Correct the cell.</td></tr>
+      <tr><td>Fatal / Non-Fatal is required when an error is found</td><td>Fill it in.</td></tr>
+      <tr><td>&hellip; must be a value from the list</td><td>Pick the value from the dropdown list.</td></tr>
+      <tr><td>Records Checked cannot be more than Records Worked</td><td>Correct the count.</td></tr>
+      <tr><td>A person cannot audit their own work</td><td>Another auditor must audit that row.</td></tr>
+      <tr><td>This result has a dispute, so it can no longer be changed here</td><td>It is decided in Disputes.</td></tr>
+      <tr><td>Errors cannot be recorded yet: the lists are empty</td><td>Ask the Quality Manager or a Manager to fill in Dropdown lists.</td></tr>
+      <tr><td>There is nothing waiting to be audited</td><td>Create the sample first.</td></tr>
+    </tbody></table></div>
+
+    <h2 id="roles"><span class="n">8</span>What each role does</h2>
+    <div class="tablewrap"><table><tbody>
+      <tr><td style="width:300px"><span class="pill role" style="--c:#c2410c">QA</span> <span class="pill role" style="--c:#be185d">QA Lead</span> <span class="pill role" style="--c:#7c3aed">Quality Manager</span></td><td>Create samples, download the audit file, and upload results.</td></tr>
+      <tr><td><span class="pill role" style="--c:#be185d">QA Lead</span> <span class="pill role" style="--c:#7c3aed">Quality Manager</span></td><td>Also see the quality data of all teams, and review disputes.</td></tr>
+      <tr><td><span class="pill role" style="--c:#7c3aed">Quality Manager</span></td><td>Maintains the dropdown lists used for errors.</td></tr>
+    </tbody></table></div>
+
+    <footer>ABA Production &amp; Quality Tracker &middot; Tutorial &middot; The app holds no patient details.</footer>
+  </main>
+</div>
+</body>
+</html>

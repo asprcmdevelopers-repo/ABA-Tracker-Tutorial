@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Uploading work - ABA Tracker Tutorial</title>
+<link rel="stylesheet" href="style.css?v=13">
+</head>
+<body>
+<div class="layout">
+  <aside class="side">
+    <div class="brand"><div class="logo">A</div><div>ABA Tracker<small>Tutorial</small></div></div>
+    <h4>Topics</h4>
+    <a href="index.html">Home</a>
+    <a href="workflow.html">How it all fits</a>
+    <a href="signin.html">Signing in</a>
+    <a href="roles.html">Roles &amp; permissions</a>
+    <a class="on" href="upload.html">Uploading work</a>
+    <a class="sub" href="#steps">1. The three steps</a>
+    <a class="sub" href="#template">2. The template</a>
+    <a class="sub" href="#filling">3. Filling it in</a>
+    <a class="sub" href="#check">4. Checking before you submit</a>
+    <a class="sub" href="#existing">5. If the day already has work</a>
+    <a class="sub" href="#when">6. When you can upload</a>
+    <a class="sub" href="#messages">7. Common messages</a>
+    <a href="dashboard.html">Dashboard &amp; history</a>
+    <a href="audit.html">Audit</a>
+    <a href="disputes.html">Disputes</a>
+    <a href="team.html">Team &amp; reports</a>
+    <a href="admin.html">Admin set-up</a>
+  </aside>
+  <main>
+    <div class="crumb"><a href="index.html">Tutorial</a> / Uploading work</div>
+    <h1>Uploading work</h1>
+    <p class="lead">Each day you record the work you did in an Excel template and upload it. The app checks the file, shows you what it found, and saves it only when you submit.</p>
+    <p class="note"><span class="pill role" style="--c:#2563eb">Member</span> <span class="pill role" style="--c:#0d9488">TL</span> &nbsp;Menu: <b>Upload work</b></p>
+
+    <h2 id="steps"><span class="n">1</span>The three steps</h2>
+    <p class="note">The page shows these three steps at the top, so you always know where you are.</p>
+    <div class="grid c3">
+      <div class="card flow"><span class="order">1</span><h3>Choose file</h3>
+        <p>Click <b>Download template</b> and fill it in. Then drop the file on the page, or click <b>Choose file</b>.</p>
+        <div class="does">The app reads and checks every row. Nothing is saved yet.</div></div>
+      <div class="card flow"><span class="order">2</span><h3>Check and submit</h3>
+        <p>Look at the summary and any rows with a problem. Then click <b>Submit</b>.</p>
+        <div class="does">The app saves the rows that passed the checks.</div></div>
+      <div class="card flow"><span class="order">3</span><h3>Done</h3>
+        <p>See your Production % for the days you uploaded.</p>
+        <div class="does">Your dashboard is updated straight away.</div></div>
+    </div>
+
+    <h2 id="template"><span class="n">2</span>The template</h2>
+    <p class="note">The template has two sheets for work. Use the one that fits the kind of work. A third sheet, <i>How to fill</i>, repeats the tips below.</p>
+    <div class="grid c2">
+      <div class="card role" style="--c:#2563eb">
+        <h3>Item-Level Work</h3>
+        <div class="who">Work logged per claim or reference ID. One row means one claim worked once.</div>
+        <div class="desig" style="border-top:0;padding-top:0;margin-top:4px"><b>Required columns</b>
+          <span class="chip">Work Date</span><span class="chip">Employee ID</span><span class="chip">Employee Name</span><span class="chip">Practice</span><span class="chip">Process</span><span class="chip">Function</span><span class="chip">Reference ID Type</span><span class="chip">Reference ID</span><span class="chip">Action / Status</span></div>
+        <div class="desig"><b>Optional columns</b>
+          <span class="chip opt">Shared Folder File Path</span><span class="chip opt">Remarks</span></div>
+      </div>
+      <div class="card role" style="--c:#0d9488">
+        <h3>Bulk Work</h3>
+        <div class="who">High-volume work logged as a total count, and downtime. One row means one total for a function that day.</div>
+        <div class="desig" style="border-top:0;padding-top:0;margin-top:4px"><b>Required columns</b>
+          <span class="chip">Work Date</span><span class="chip">Employee ID</span><span class="chip">Employee Name</span><span class="chip">Practice</span><span class="chip">Process</span><span class="chip">Function</span><span class="chip">Records Worked</span><span class="chip">Shared Folder File Path</span></div>
+        <div class="desig"><b>Optional columns</b>
+          <span class="chip opt">Time Spent (hrs)</span><span class="chip opt">Remarks</span></div>
+      </div>
+    </div>
+
+    <div class="sample">
+      <div class="sample-tag">Sample &middot; how the filled template looks</div>
+      <p class="cap">Sheet: Item-Level Work</p>
+      <div class="tablewrap"><table class="xl"><thead><tr><th>Work Date</th><th>Employee ID</th><th>Employee Name</th><th>Practice</th><th>Process</th><th>Function</th><th>Reference ID Type</th><th>Reference ID</th><th>Action / Status</th><th class="opt">Shared Folder File Path</th><th class="opt">Remarks</th></tr></thead><tbody>
+        <tr><td>2026-12-15</td><td>ASP0000</td><td>Sample Member</td><td>Practice A</td><td>Billing</td><td>Charge Entry</td><td>Claim ID</td><td>CLM-104522</td><td>Completed</td><td></td><td></td></tr>
+        <tr><td>2026-12-15</td><td>ASP0000</td><td>Sample Member</td><td>Practice A</td><td>Billing</td><td>Charge Entry</td><td>Claim ID</td><td>CLM-104523</td><td>Completed</td><td></td><td></td></tr>
+        <tr><td>2026-12-15</td><td>ASP0000</td><td>Sample Member</td><td>Practice B</td><td>AR</td><td>AR Follow-up</td><td>Encounter ID</td><td>ENC-88317</td><td>Pending</td><td></td><td>Called payer</td></tr>
+      </tbody></table></div>
+      <p class="cap" style="margin-top:14px">Sheet: Bulk Work</p>
+      <div class="tablewrap"><table class="xl"><thead><tr><th>Work Date</th><th>Employee ID</th><th>Employee Name</th><th>Practice</th><th>Process</th><th>Function</th><th>Records Worked</th><th class="opt">Time Spent (hrs)</th><th>Shared Folder File Path</th><th class="opt">Remarks</th></tr></thead><tbody>
+        <tr><td>2026-12-15</td><td>ASP0000</td><td>Sample Member</td><td>Practice A</td><td>Billing</td><td>BHPN Billing</td><td>240</td><td>3</td><td>\\share\ABA\2026-12-15\bhpn.xlsx</td><td></td></tr>
+        <tr><td>2026-12-15</td><td>ASP0000</td><td>Sample Member</td><td>Practice A</td><td>Billing</td><td>Downtime</td><td>0</td><td>1.5</td><td>\\share\ABA\2026-12-15\downtime.txt</td><td>System outage</td></tr>
+      </tbody></table></div>
+    </div>
+
+    <h2 id="filling"><span class="n">3</span>Filling it in</h2>
+    <div class="tablewrap"><table><tbody>
+      <tr><td style="width:240px"><b>Dark and grey headings</b></td><td>Columns with a dark heading are required. Grey headings are optional.</td></tr>
+      <tr><td><b>Work Date</b></td><td>Type it as YYYY-MM-DD, for example <code>2026-12-04</code>.</td></tr>
+      <tr><td><b>Practice first, then Function</b></td><td>The Function list shows only that practice's functions.</td></tr>
+      <tr><td><b>Dropdown lists</b></td><td>Pick the value from the list. Do not type your own.</td></tr>
+      <tr><td><b>Same claim worked twice</b></td><td>Enter one row for each time. Each row counts as production.</td></tr>
+      <tr><td><b>Bulk work</b></td><td>The Shared Folder File Path is required and must point to the detailed file.</td></tr>
+      <tr><td><b>Downtime</b></td><td>Enter it on the Bulk Work sheet against the Downtime function, with the hours in Time Spent (hrs).</td></tr>
+      <tr><td><b>Sheets and headings</b></td><td>Do not rename the sheets or the column headings.</td></tr>
+      <tr><td><b>A fresh template</b></td><td>Download the template again when practices or functions have changed, so the lists are up to date.</td></tr>
+    </tbody></table></div>
+    <div class="callout warn"><b>No patient details</b>Reference ID is the claim or encounter ID only. Never enter a patient name, date of birth or any other patient detail. The app rejects rows that look like one.</div>
+
+    <h2 id="check"><span class="n">4</span>Checking before you submit</h2>
+    <p class="note">After you choose the file, the check screen shows four numbers, the rows with a problem, and what will be saved.</p>
+    <div class="sample">
+      <div class="sample-tag">Sample &middot; example figures only</div>
+      <div class="grid c4">
+        <div class="card tile"><div class="lbl">Rows read</div><div class="val">154</div><div class="hint">ABA-Work-2026-12-15.xlsx</div></div>
+        <div class="card tile"><div class="lbl">Ready to submit</div><div class="val g">152</div><div class="hint">150 item-level &middot; 2 bulk</div></div>
+        <div class="card tile"><div class="lbl">Rows with a problem</div><div class="val re">2</div><div class="hint">These rows will not be saved</div></div>
+        <div class="card tile"><div class="lbl">Repeat reference IDs</div><div class="val">3</div><div class="hint">Each time counts as production</div></div>
+      </div>
+      <p class="cap" style="margin-top:14px">Rows with a problem (2)</p>
+      <div class="tablewrap"><table><thead><tr><th>Sheet</th><th class="r">Row</th><th>Column</th><th>What is wrong</th></tr></thead><tbody>
+        <tr><td>Item-Level Work</td><td class="r">48</td><td>Action / Status</td><td>Action / Status is required.</td></tr>
+        <tr><td>Item-Level Work</td><td class="r">97</td><td>Work Date</td><td>Work Date is not a valid date. Use YYYY-MM-DD, for example 2026-12-04.</td></tr>
+      </tbody></table></div>
+      <p class="cap" style="margin-top:14px">What will be saved</p>
+      <div class="tablewrap"><table><thead><tr><th>Work date</th><th>Member</th><th class="r">Item-level rows</th><th class="r">Bulk records</th><th>Already uploaded for this day</th><th></th></tr></thead><tbody>
+        <tr><td>Tue, 15 Dec 2026</td><td>Sample Member <span style="color:var(--muted)">&middot; ASP0000</span></td><td class="r">150</td><td class="r">240</td><td>Nothing yet</td><td></td></tr>
+      </tbody></table></div>
+      <div style="margin-top:14px"><span class="btnm primary">Submit 152 rows</span> <span class="btnm">Cancel and choose another file</span></div>
+    </div>
+    <div class="grid c2" style="margin-top:18px">
+      <div class="card"><b>Rows with a problem</b>
+        <p style="margin:6px 0 0">Each one is listed with the sheet, the row, the column and what is wrong. You can fix them in your file and upload it again, or submit the good rows now.</p></div>
+      <div class="card"><b>What will be saved</b>
+        <p style="margin:6px 0 0">One line per work date with its row counts, what is already uploaded for that day, and a <span class="pill wait">Late upload</span> mark where it applies.</p></div>
+    </div>
+    <div class="callout"><b>Changed your mind?</b>Click <i>Cancel and choose another file</i>. Nothing from the file is kept.</div>
+
+    <h2 id="existing"><span class="n">5</span>If the day already has work</h2>
+    <p class="note">When work is already uploaded for one of the days in your file, the app asks what to do.</p>
+    <div class="grid c2">
+      <div class="card"><span class="pill part">Replace</span>
+        <p style="margin:8px 0 0">The day is replaced by this file. <b>Use this for a correction.</b></p></div>
+      <div class="card"><span class="pill part">Add</span>
+        <p style="margin:8px 0 0">These rows are added to what is already there. <b>Use this for a second batch.</b></p></div>
+    </div>
+    <div class="callout"><b>Audited rows are safe</b>Rows that were already picked for audit are always kept as they were, whichever you choose.</div>
+
+    <h2 id="when"><span class="n">6</span>When you can upload</h2>
+    <div class="tablewrap"><table><tbody>
+      <tr><td style="width:240px"><b>Upload window</b></td><td>Upload each day's work within the set number of hours after the end of that day. The Upload work page shows the hours.</td></tr>
+      <tr><td><b>Corrections</b></td><td>Corrections and re-uploads are allowed for a further period, also shown on the page, together with the oldest date you can still upload.</td></tr>
+      <tr><td><b>Future dates</b></td><td>Work dated in the future is rejected.</td></tr>
+      <tr><td><span class="pill role" style="--c:#2563eb">Member</span></td><td>Uploads only their own work, inside the window.</td></tr>
+      <tr><td><span class="pill role" style="--c:#0d9488">TL</span></td><td>Can also upload for other members, and for earlier dates. Those uploads are marked late.</td></tr>
+    </tbody></table></div>
+
+    <h2 id="messages"><span class="n">7</span>Common messages</h2>
+    <p class="note">What the app may tell you, and what to do about it.</p>
+    <div class="tablewrap"><table><thead><tr><th>Message</th><th>What to do</th></tr></thead><tbody>
+      <tr><td>This file does not have the template's sheets</td><td>Download the template again and use it.</td></tr>
+      <tr><td>This file could not be read</td><td>Save it as .xlsx, without a password.</td></tr>
+      <tr><td>Work Date is not a valid date</td><td>Type the date as YYYY-MM-DD.</td></tr>
+      <tr><td>The upload and correction window closed</td><td>Ask your Team Lead to upload it for you.</td></tr>
+      <tr><td>You can upload only your own work</td><td>Remove the rows that have another Employee ID.</td></tr>
+      <tr><td>&ldquo;&hellip;&rdquo; is bulk work, or is item-level work</td><td>Move the row to the other sheet.</td></tr>
+      <tr><td>&ldquo;&hellip;&rdquo; is not in the list</td><td>Pick the value from the dropdown list.</td></tr>
+      <tr><td>The file has too many rows</td><td>Split it into smaller files.</td></tr>
+    </tbody></table></div>
+    <div class="callout"><b>My recent uploads</b>The bottom of the Upload work page lists your last ten files, with the rows accepted and rejected in each.</div>
+
+    <footer>ABA Production &amp; Quality Tracker &middot; Tutorial &middot; The app holds no patient details.</footer>
+  </main>
+</div>
+</body>
+</html>
