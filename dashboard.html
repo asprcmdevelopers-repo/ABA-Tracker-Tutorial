@@ -98,10 +98,31 @@
     </tbody></table></div>
     <p class="note" style="margin-top:18px"><b>What changes the target</b></p>
     <div class="grid c3">
-      <div class="card"><b>Ramp-up</b><p style="margin:6px 0 0">A new member has a reduced target for the first weeks.</p></div>
+      <div class="card"><b>Ramp-up</b><p style="margin:6px 0 0">A new member has a reduced target for the first weeks. See below.</p></div>
       <div class="card"><b>Downtime</b><p style="margin:6px 0 0">Hours logged as downtime reduce that day's target.</p></div>
       <div class="card"><b>Leave, holidays and weekly off</b><p style="margin:6px 0 0">These days carry no target and are not counted as missing.</p></div>
     </div>
+
+    <p class="note" id="rampup" style="margin-top:22px"><b>Ramp-up for new members</b></p>
+    <p class="note">A settling-in period. For the first weeks after the start date, a new member's daily target is reduced, so their Production % is fair while they are learning.</p>
+    <div class="tablewrap"><table><thead><tr><th>Setting</th><th>Today's value</th><th>Where it is set</th></tr></thead><tbody>
+      <tr><td>Ramp-up length</td><td>The first <b>4 weeks</b>, counted from the member's start date</td><td>Admin &gt; Targets &amp; rules &gt; Production</td></tr>
+      <tr><td>Ramp-up target</td><td><b>50%</b> of the full daily target</td><td>Admin &gt; Targets &amp; rules &gt; Production</td></tr>
+      <tr><td>Start date</td><td>Each member's own date</td><td>Admin &gt; Users &amp; teams &gt; Edit</td></tr>
+    </tbody></table></div>
+    <div class="sample">
+      <div class="sample-tag">Worked example &middot; a function with a daily target of 80</div>
+      <div class="tablewrap"><table><thead><tr><th>Member</th><th class="r">Work done</th><th class="r">Target that day</th><th class="r">Production %</th></tr></thead><tbody>
+        <tr><td>In ramp-up (week 2) <span class="pill part">Ramp-up</span></td><td class="r">36</td><td class="r">40</td><td class="r a">90.0%</td></tr>
+        <tr><td>After ramp-up (week 5)</td><td class="r">36</td><td class="r">80</td><td class="r re">45.0%</td></tr>
+        <tr><td>After ramp-up (week 5)</td><td class="r">76</td><td class="r">80</td><td class="r a">95.0%</td></tr>
+      </tbody></table></div>
+    </div>
+    <div class="tablewrap"><table><tbody>
+      <tr><td style="width:240px"><b>How you know</b></td><td>Your dashboard says <i>You are in ramp-up</i>, and the days show a <span class="pill part">Ramp-up</span> mark. Your TL sees the same mark beside your name on the Team page.</td></tr>
+      <tr><td><b>When it ends</b></td><td>The full target applies automatically from the day after the period. You do not need to do anything.</td></tr>
+      <tr><td><b>Earlier days</b></td><td>Days inside the period keep their reduced target. Only later days use the full target.</td></tr>
+    </tbody></table></div>
 
     <h2 id="quality"><span class="n">5</span>How Quality % is worked out</h2>
     <div class="card formula">Quality % = (items audited &minus; errors) &divide; items audited</div>
